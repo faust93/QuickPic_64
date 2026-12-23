@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="30" android:compileSdkVersionCodename="11" package="com.alensw.PicFolder" platformBuildVersionCode="30" platformBuildVersionName="11">
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.CHANGE_WIFI_MULTICAST_STATE"/>
+    <uses-permission android:name="android.permission.WRITE_SYNC_SETTINGS"/>
+    <uses-permission android:name="android.permission.NFC"/>
+    <uses-permission android:name="android.permission.SET_WALLPAPER"/>
+    <uses-permission android:name="android.permission.SET_WALLPAPER_HINTS"/>
+    <uses-permission android:name="com.android.launcher.permission.INSTALL_SHORTCUT"/>
+    <uses-permission android:minSdkVersion="25" android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>
+    <uses-permission android:name="android.permission.AUTHENTICATE_ACCOUNTS"/>
+    <application android:allowBackup="true" android:grantUriPermissions="true" android:hardwareAccelerated="true" android:icon="@mipmap/ic_launcher_alt" android:label="@string/app_name_alt" android:logo="@mipmap/ic_launcher_alt" android:name=".QuickApp" android:requestLegacyExternalStorage="true" android:resizeableActivity="true" android:roundIcon="@mipmap/ic_launcher_round_alt" largeHeap="true" supportsRtl="true">
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:label="@string/update" android:name="com.alensw.updater.UpdateView" android:theme="@style/LaunchScreen"/>
+        <provider android:authorities="com.alensw.PicFolder.provider" android:exported="false" android:grantUriPermissions="true" android:name="android.support.v4.content.FileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/provider_paths"/>
+        </provider>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:label="@string/app_name_alt" android:name=".GalleryActivity" android:theme="@style/LaunchScreen">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+                <category android:name="android.intent.category.LEANBACK_LAUNCHER"/>
+                <category android:name="android.intent.category.APP_GALLERY"/>
+                <category android:name="android.intent.category.MULTIWINDOW_LAUNCHER"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.GET_CONTENT"/>
+                <category android:name="android.intent.category.OPENABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="image/*"/>
+                <data android:mimeType="video/*"/>
+                <data android:mimeType="vnd.android.cursor.dir/image"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.PICK"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="image/*"/>
+                <data android:mimeType="video/*"/>
+                <data android:mimeType="vnd.android.cursor.dir/image"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="image/*"/>
+                <data android:mimeType="vnd.android.cursor.dir/image"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.android.camera.action.REVIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="image/*"/>
+                <data android:mimeType="video/*"/>
+                <data android:mimeType="vnd.android.cursor.dir/image"/>
+                <data android:mimeType="vnd.android.cursor.dir/video"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.cooliris.media.action.REVIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="image/*"/>
+                <data android:mimeType="video/*"/>
+                <data android:mimeType="vnd.android.cursor.dir/image"/>
+                <data android:mimeType="vnd.android.cursor.dir/video"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:label="@string/edit" android:name=".CropActivity" android:theme="@style/LaunchScreen">
+            <intent-filter>
+                <action android:name="android.intent.action.EDIT"/>
+                <action android:name="com.android.camera.action.CROP"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.ALTERNATIVE"/>
+                <category android:name="android.intent.category.SELECTED_ALTERNATIVE"/>
+                <data android:mimeType="image/*"/>
+                <data android:mimeType="vnd.android.cursor.dir/image"/>
+            </intent-filter>
+        </activity>
+        <activity android:autoRemoveFromRecents="false" android:configChanges="keyboardHidden|orientation|screenSize" android:label="@string/video_player" android:name=".PlayerActivity" android:theme="@style/LaunchActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="video/*"/>
+                <data android:mimeType="vnd.android.cursor.dir/video"/>
+            </intent-filter>
+        </activity>
+        <activity-alias android:configChanges="keyboardHidden|orientation|screenSize" android:name=".StreamingActivity" android:targetActivity="com.alensw.PicFolder.PlayerActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="video/*"/>
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:scheme="rtsp"/>
+            </intent-filter>
+        </activity-alias>
+        <activity android:label="@string/wallpaper" android:name=".WallpaperActivity" android:theme="@style/LaunchScreen">
+            <intent-filter>
+                <action android:name="android.intent.action.SET_WALLPAPER"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.ATTACH_DATA"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="image/*"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:label="@string/upload_to_cloud" android:name="com.alensw.cloud.ShareToCloudActivity" android:theme="@style/LaunchScreen">
+            <intent-filter>
+                <action android:name="android.intent.action.SEND"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="image/*"/>
+                <data android:mimeType="video/*"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND_MULTIPLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="image/*"/>
+                <data android:mimeType="video/*"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:label="@string/settings" android:name="com.alensw.ui.activity.MainPreference" android:theme="@style/LaunchScreen"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.alensw.ui.activity.PathListActivity"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:label="@string/theme" android:name="com.alensw.ui.activity.SelectThemeActivity"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:label="@string/login" android:name="com.alensw.cloud.oauth.BasicAuthActivity"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:label="@string/login" android:name="com.alensw.cloud.oauth.GmsAuthActivity"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:label="@string/login" android:name="com.alensw.cloud.oauth.OAuthActivity"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:launchMode="singleInstance" android:name="com.alensw.cloud.UrlTaskActivity"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:label="@string/included_folders" android:name="com.alensw.cloud.CloudConfigActivity" android:theme="@style/LaunchScreen"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:label="@string/transfer" android:name="com.alensw.transfer.TransferActivity" android:theme="@style/LaunchScreen">
+            <intent-filter>
+                <action android:name="android.intent.action.SEND"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="*/*"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND_MULTIPLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="*/*"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:label="@string/cloud_backup" android:name="com.alensw.cloud.sync.SyncSettings"/>
+        <activity android:configChanges="keyboard|orientation" android:launchMode="singleTask" android:name="com.dropbox.client2.android.AuthActivity" android:theme="@style/LaunchScreen">
+            <intent-filter>
+                <data android:scheme="db-yym2znx51x2c89x"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <provider android:authorities="com.alensw.PicFolder.FileProvider" android:exported="true" android:grantUriPermissions="true" android:name=".FileProvider"/>
+        <provider android:authorities="com.alensw.PicFolder.CloudProvider" android:exported="true" android:grantUriPermissions="true" android:name=".CloudProvider"/>
+        <service android:exported="false" android:name="com.alensw.cloud.UrlTaskService"/>
+        <service android:exported="false" android:name="com.alensw.transfer.TransferService"/>
+        <provider android:authorities="com.alensw.PicFolder.cloud.sync" android:exported="false" android:label="@string/cloud_backup" android:name="com.alensw.cloud.sync.Provider"/>
+        <service android:exported="false" android:name="com.alensw.cloud.sync.SyncService">
+            <intent-filter>
+                <action android:name="android.content.SyncAdapter"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.accounts.AccountAuthenticator"/>
+            </intent-filter>
+            <meta-data android:name="android.content.SyncAdapter" android:resource="@xml/sync_adapter"/>
+            <meta-data android:name="android.accounts.AccountAuthenticator" android:resource="@xml/authenticator"/>
+        </service>
+        <receiver android:enabled="false" android:name="com.alensw.cloud.sync.ConnectionChangeReceiver">
+            <intent-filter>
+                <action android:name="android.net.conn.CONNECTIVITY_CHANGE"/>
+                <action android:name="android.intent.action.ACTION_POWER_CONNECTED"/>
+            </intent-filter>
+        </receiver>
+        <uses-library android:name="com.sec.android.app.multiwindow" android:required="false"/>
+        <meta-data android:name="com.sec.android.support.multiwindow" android:value="true"/>
+    </application>
+</manifest>

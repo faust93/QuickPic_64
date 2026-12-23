@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="ListView.DropDown" parent="@android:style/Widget.Material.ListView.DropDown" />
+    <style name="MenuText" parent="@android:style/TextAppearance.Material.Widget.TextView.PopupMenu">
+        <item name="android:singleLine">true</item>
+    </style>
+    <style name="SeekBar.Video" parent="@android:style/Widget.Material.SeekBar" />
+    <style name="Theme.Dialog.Dark" parent="@android:style/Theme.Material.Dialog">
+        <item name="android:colorAccent">?android:textColorSecondary</item>
+    </style>
+    <style name="Theme.Dialog.Light" parent="@android:style/Theme.Material.Light.Dialog">
+        <item name="android:colorAccent">?android:textColorSecondary</item>
+    </style>
+    <style name="Theme.Translucid" parent="@style/Theme.Base.Translucid">
+        <item name="android:colorAccent">?android:textColorPrimary</item>
+        <item name="colorActionBar">@color/bar_translucid</item>
+        <item name="colorBackground">@color/theme_material_translucid</item>
+        <item name="colorMask">@color/theme_material_translucid</item>
+    </style>
+    <style name="Theme.Dark" parent="@style/Theme.Base.Dark">
+        <item name="android:colorAccent">@color/accent_theme_dark</item>
+        <item name="colorActionBar">@color/bar_material_dark</item>
+        <item name="colorBackground">@color/theme_material_dark</item>
+        <item name="colorMask">@color/dialog_dark</item>
+        <item name="bgInterface">#2f64b5f6</item>
+        <item name="bgAlbum">#2f80c783</item>
+        <item name="bgView">#2fff8a66</item>
+        <item name="bgSecurity">#2f4cb6ac</item>
+        <item name="bgSlideshow">#2ffdcc83</item>
+        <item name="bgUpdate">#2fb39ddb</item>
+        <item name="bgCache">#2ff38fb1</item>
+        <item name="bgAbout">#2ff5f5f5</item>
+        <item name="icoInterface">#ff64b5f6</item>
+        <item name="icoAlbum">#ff80c783</item>
+        <item name="icoView">#ffff8a66</item>
+        <item name="icoSecurity">#ff4cb6ac</item>
+        <item name="icoSlideshow">#fffdcc83</item>
+        <item name="icoUpdate">#ffb39ddb</item>
+        <item name="icoCache">#fff38fb1</item>
+        <item name="icoAbout">#fff5f5f5</item>
+    </style>
+    <style name="Theme.Black" parent="@style/Theme.Base.Dark">
+        <item name="android:colorAccent">@color/accent_theme_dark</item>
+        <item name="colorActionBar">@color/bar_material_black</item>
+        <item name="colorBackground">@color/theme_material_black</item>
+        <item name="colorMask">@color/dialog_black</item>
+        <item name="bgInterface">#3f00e5ff</item>
+        <item name="bgAlbum">#3f00ff76</item>
+        <item name="bgView">#3fff7000</item>
+        <item name="bgSecurity">#3f1de9b6</item>
+        <item name="bgSlideshow">#3fffea00</item>
+        <item name="bgUpdate">#3fb388ff</item>
+        <item name="bgCache">#3fff71fc</item>
+        <item name="bgAbout">#3fffffff</item>
+        <item name="icoInterface">#ff00e5ff</item>
+        <item name="icoAlbum">#ff00ff76</item>
+        <item name="icoView">#ffff7000</item>
+        <item name="icoSecurity">#ff1de9b6</item>
+        <item name="icoSlideshow">#ffffea00</item>
+        <item name="icoUpdate">#ffb388ff</item>
+        <item name="icoCache">#ffff71fc</item>
+        <item name="icoAbout">#ffffffff</item>
+    </style>
+    <style name="Theme.Blue" parent="@style/Theme.Base.Color">
+        <item name="android:colorAccent">@color/accent_theme_light</item>
+        <item name="colorActionBar">@color/theme_material_blue</item>
+        <item name="colorBackground">@color/theme_material_light</item>
+        <item name="colorMask">@color/dialog_light</item>
+        <item name="colorNavigateBar">@color/theme_material_blue</item>
+        <item name="colorStatusBar">@color/bar_material_blue</item>
+        <item name="bgInterface">#2f2196f3</item>
+        <item name="bgAlbum">#2f4caf50</item>
+        <item name="bgView">#2fff5722</item>
+        <item name="bgSecurity">#2f009688</item>
+        <item name="bgSlideshow">#2fff9800</item>
+        <item name="bgUpdate">#2f673ab7</item>
+        <item name="bgCache">#2fe91e63</item>
+        <item name="bgAbout">#2f607d8b</item>
+        <item name="icoInterface">#ff2196f3</item>
+        <item name="icoAlbum">#ff4caf50</item>
+        <item name="icoView">#ffff5722</item>
+        <item name="icoSecurity">#ff009688</item>
+        <item name="icoSlideshow">#ffff9800</item>
+        <item name="icoUpdate">#ff673ab7</item>
+        <item name="icoCache">#ffe91e63</item>
+        <item name="icoAbout">#ff607d8b</item>
+    </style>
+    <style name="Theme.DarkColor" parent="@style/Theme.Base.Dark">
+        <item name="colorActionBar">@color/theme_material_dark_color</item>
+        <item name="colorBackground">@color/theme_material_dark_color</item>
+        <item name="colorMask">@color/dialog_dark_color</item>
+        <item name="themeIconColor">?android:textColorPrimary</item>
+    </style>
+    <style name="Theme.Player" parent="@style/Theme.Dark">
+        <item name="android:seekBarStyle">@style/SeekBar.Video</item>
+        <item name="android:colorAccent">@android:color/white</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="colorActionBar">@color/bar_translucid</item>
+        <item name="colorBackground">@android:color/black</item>
+    </style>
+    <style name="ActionBar.System.Dark" parent="@android:style/Widget.Material.ActionBar" />
+    <style name="ActionBar.System.Light" parent="@android:style/Widget.Material.Light.ActionBar" />
+    <style name="ActionBar.System.Color" parent="@android:style/Widget.Material.ActionBar.Solid">
+        <item name="android:titleTextStyle">@android:style/TextAppearance.Material.Widget.ActionBar.Title.Inverse</item>
+        <item name="android:subtitleTextStyle">@android:style/TextAppearance.Material.Widget.ActionBar.Subtitle.Inverse</item>
+    </style>
+    <style name="ActionBar.TabText.Color" parent="@android:style/Widget.Material.Light.ActionBar.TabText">
+        <item name="android:textColor">?android:textColorPrimaryInverse</item>
+    </style>
+    <style name="ActionButton.System" parent="@android:style/Widget.Material.ActionButton" />
+    <style name="Theme.System.Dark" parent="@android:style/Theme.Material.Wallpaper">
+        <item name="android:dialogTheme">@style/Theme.Dialog.Dark</item>
+        <item name="android:alertDialogTheme">@style/Theme.Dialog.Alert.Dark</item>
+        <item name="android:actionModeSplitBackground">@null</item>
+        <item name="android:colorAccent">@color/icon_dark</item>
+        <item name="android:statusBarColor">?colorStatusBar</item>
+        <item name="android:navigationBarColor">?colorNavigateBar</item>
+    </style>
+    <style name="Theme.System.Light" parent="@android:style/Theme.Material.Light">
+        <item name="android:dialogTheme">@style/Theme.Dialog.Light</item>
+        <item name="android:alertDialogTheme">@style/Theme.Dialog.Alert.Light</item>
+        <item name="android:actionModeSplitBackground">@null</item>
+        <item name="android:colorAccent">@color/icon_light</item>
+        <item name="android:statusBarColor">?colorStatusBar</item>
+        <item name="android:navigationBarColor">?colorNavigateBar</item>
+    </style>
+    <style name="Theme.System.Color" parent="@style/Theme.System.Light">
+        <item name="android:actionBarTabTextStyle">@style/ActionBar.TabText.Color</item>
+        <item name="android:actionBarTheme">@style/ActionBar.Theme.Color</item>
+    </style>
+    <style name="ActionButton.System.Overflow" parent="@android:style/Widget.Material.ActionButton.Overflow" />
+    <style name="ActionBar.Theme.Color" parent="@android:style/ThemeOverlay.Material.ActionBar">
+        <item name="android:colorControlNormal">?android:textColorPrimaryInverse</item>
+        <item name="android:colorControlActivated">?android:textColorPrimaryInverse</item>
+    </style>
+    <style name="Theme.Dialog.Alert.Dark" parent="@android:style/Theme.Material.Dialog.Alert">
+        <item name="android:colorAccent">@color/accent_theme_dark</item>
+    </style>
+    <style name="Theme.Dialog.Alert.Light" parent="@android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">@color/bar_material_blue</item>
+    </style>
+    <style name="Theme.System.Gray" parent="@android:style/Theme.Material">
+        <item name="android:dialogTheme">@style/Theme.Dialog.Dark</item>
+        <item name="android:alertDialogTheme">@style/Theme.Dialog.Alert.Dark</item>
+        <item name="android:actionModeSplitBackground">@null</item>
+        <item name="android:colorAccent">@color/icon_dark</item>
+        <item name="android:statusBarColor">?colorStatusBar</item>
+        <item name="android:navigationBarColor">?colorNavigateBar</item>
+    </style>
+</resources>

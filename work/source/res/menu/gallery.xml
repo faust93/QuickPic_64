@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@id/sort" android:title="@string/sort" />
+    <item android:id="@id/camera" android:title="@string/camera" />
+    <item android:id="@id/search" android:title="@android:string/search_go" />
+    <item android:id="@id/browse_mode" android:title="@string/browse_mode" />
+    <item android:id="@id/show_hidden" android:title="@string/show_hidden" />
+    <item android:id="@id/add" android:title="@string/add" />
+    <item android:id="@id/transfer" android:title="@string/transfer" />
+    <item android:id="@id/settings" android:title="@string/settings" />
+</menu>

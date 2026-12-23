@@ -1,0 +1,381 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="ActionBar.Dark" parent="@style/ActionBar.Inherit.Dark">
+        <item name="android:background">?colorActionBar</item>
+    </style>
+    <style name="ActionBar.Light" parent="@style/ActionBar.Inherit.Light">
+        <item name="android:background">?colorActionBar</item>
+    </style>
+    <style name="ActionBar.Color" parent="@style/ActionBar.Inherit.Color">
+        <item name="android:background">?colorActionBar</item>
+    </style>
+    <style name="ActionItem">
+        <item name="android:background">@drawable/item_background</item>
+        <item name="android:focusable">true</item>
+    </style>
+    <style name="ActionButton.Base" parent="@style/ActionItem">
+        <item name="android:gravity">center</item>
+        <item name="android:layout_height">@dimen/button_height</item>
+        <item name="android:scaleType">center</item>
+        <item name="android:minHeight">@dimen/button_height</item>
+    </style>
+    <style name="ActionButton" parent="@style/ActionButton.Base">
+        <item name="android:padding">@dimen/button_padding</item>
+        <item name="android:layout_width">@dimen/button_width</item>
+        <item name="android:minWidth">@dimen/button_width</item>
+    </style>
+    <style name="ActionButton.Home" parent="@style/ActionButton.Base">
+        <item name="android:layout_width">@dimen/home_width</item>
+    </style>
+    <style name="ActionButton.Overflow" parent="@style/ActionButton.Base">
+        <item name="android:paddingLeft">@dimen/overflow_padding_left</item>
+        <item name="android:paddingTop">@dimen/overflow_padding</item>
+        <item name="android:paddingRight">@dimen/overflow_padding</item>
+        <item name="android:paddingBottom">@dimen/overflow_padding</item>
+        <item name="android:layout_width">@dimen/overflow_width</item>
+        <item name="android:scaleType">center</item>
+        <item name="android:minWidth">@dimen/overflow_width</item>
+    </style>
+    <style name="ActionText" parent="@style/ActionItem">
+        <item name="android:textSize">@dimen/action_text_size</item>
+        <item name="android:textColor">?android:textColorPrimary</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:padding">2.0dp</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">@dimen/button_height</item>
+        <item name="android:minWidth">4.0dp</item>
+        <item name="android:singleLine">true</item>
+    </style>
+    <style name="ImageGrid">
+        <item name="android:focusable">true</item>
+        <item name="android:focusableInTouchMode">true</item>
+        <item name="android:fadingEdgeLength">4.0dp</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">match_parent</item>
+    </style>
+    <style name="ListView.Dark" parent="@android:style/Widget.ListView">
+        <item name="android:listSelector">@drawable/item_background</item>
+        <item name="android:cacheColorHint">@android:color/transparent</item>
+    </style>
+    <style name="ListView.Light" parent="@android:style/Widget.ListView.White">
+        <item name="android:listSelector">@drawable/item_background</item>
+        <item name="android:cacheColorHint">@android:color/transparent</item>
+    </style>
+    <style name="ListView.DropDown" parent="@android:style/Widget.ListView.DropDown">
+        <item name="android:listSelector">@drawable/item_background</item>
+        <item name="android:divider">@null</item>
+    </style>
+    <style name="MenuText">
+        <item name="android:textSize">@dimen/menu_text_size</item>
+        <item name="android:textColor">?android:textColorPrimary</item>
+        <item name="android:singleLine">true</item>
+    </style>
+    <style name="ProgressBar.Horizontal.Dark" parent="@android:style/Widget.ProgressBar.Horizontal">
+        <item name="android:indeterminateDrawable">@drawable/progress_horizontal_light</item>
+        <item name="android:progressDrawable">@drawable/progress_horizontal_dark</item>
+    </style>
+    <style name="ProgressBar.Horizontal.Light" parent="@android:style/Widget.ProgressBar.Horizontal">
+        <item name="android:indeterminateDrawable">@drawable/progress_horizontal_light</item>
+        <item name="android:progressDrawable">@drawable/progress_horizontal_light</item>
+    </style>
+    <style name="ProgressBar.Title.Dark" parent="@android:style/Widget.ProgressBar.Small">
+        <item name="android:layout_gravity">center_vertical</item>
+        <item name="android:padding">@dimen/progress_padding</item>
+    </style>
+    <style name="ProgressBar.Title.Light" parent="@android:style/Widget.ProgressBar.Small.Inverse">
+        <item name="android:layout_gravity">center_vertical</item>
+        <item name="android:padding">@dimen/progress_padding</item>
+    </style>
+    <style name="TabText">
+        <item name="android:textSize">@dimen/action_subtitle_size</item>
+        <item name="android:gravity">center</item>
+        <item name="android:layout_gravity">center</item>
+        <item name="android:padding">4.0dp</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:singleLine">true</item>
+    </style>
+    <style name="ToolBar">
+        <item name="android:clickable">true</item>
+    </style>
+    <style name="ToolBar.Top" parent="@style/ToolBar">
+        <item name="android:layout_gravity">top</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:clickable">true</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">@dimen/button_height</item>
+        <item name="android:layout_alignParentTop">true</item>
+    </style>
+    <style name="ToolBar.Bottom" parent="@style/ToolBar">
+        <item name="android:layout_gravity">bottom</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_alignParentBottom">true</item>
+    </style>
+    <style name="ToolBar.Left" parent="@style/ToolBar">
+        <item name="android:layout_gravity">left|center</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_alignParentLeft">true</item>
+        <item name="android:layout_centerVertical">true</item>
+        <item name="colorBackground">@color/theme_material_gray</item>
+    </style>
+    <style name="SeekBar.System" parent="@android:style/Widget.SeekBar" />
+    <style name="SeekBar.Video" parent="@style/SeekBar.System">
+        <item name="android:indeterminateDrawable">@drawable/progress_horizontal_dark</item>
+        <item name="android:progressDrawable">@drawable/progress_horizontal_dark</item>
+        <item name="android:thumb">@drawable/scrubber_video</item>
+        <item name="android:thumbOffset">16.0dp</item>
+    </style>
+    <style name="VideoButton" parent="@style/ActionButton.Base">
+        <item name="android:padding">4.0dp</item>
+        <item name="android:layout_width">@dimen/circle_size</item>
+        <item name="android:layout_height">@dimen/circle_size</item>
+    </style>
+    <style name="VideoButton.Small" parent="@style/ActionButton.Base">
+        <item name="android:padding">4.0dp</item>
+        <item name="android:layout_width">@dimen/circle2_size</item>
+        <item name="android:layout_height">@dimen/circle2_size</item>
+    </style>
+    <style name="Theme.Dialog.Dark" parent="@android:style/Theme.Dialog">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:scrollbarThumbHorizontal">@drawable/scrollbar_handle</item>
+        <item name="android:scrollbarThumbVertical">@drawable/scrollbar_handle</item>
+        <item name="android:listViewStyle">@style/ListView.Dark</item>
+        <item name="android:progressBarStyleHorizontal">@style/ProgressBar.Horizontal.Dark</item>
+        <item name="android:itemTextAppearance">@android:style/TextAppearance.Large</item>
+        <item name="colorDialog">@color/dialog_dark</item>
+    </style>
+    <style name="Theme.Dialog.Light" parent="@android:style/Theme.Dialog">
+        <item name="android:textColorPrimary">?android:textColorPrimaryInverse</item>
+        <item name="android:textColorSecondary">?android:textColorSecondaryInverse</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:scrollbarThumbHorizontal">@drawable/scrollbar_handle</item>
+        <item name="android:scrollbarThumbVertical">@drawable/scrollbar_handle</item>
+        <item name="android:listViewStyle">@style/ListView.Light</item>
+        <item name="android:progressBarStyleHorizontal">@style/ProgressBar.Horizontal.Light</item>
+        <item name="android:itemTextAppearance">@android:style/TextAppearance.Large.Inverse</item>
+        <item name="colorDialog">@color/dialog_light</item>
+    </style>
+    <style name="Theme.Inherit.Dark" parent="@android:style/Theme">
+        <item name="android:windowTitleSize">@dimen/button_height</item>
+        <item name="android:windowTitleBackgroundStyle">@style/ActionBar.Dark</item>
+        <item name="android:scrollbarThumbHorizontal">@drawable/scrollbar_handle</item>
+        <item name="android:scrollbarThumbVertical">@drawable/scrollbar_handle</item>
+        <item name="android:listViewStyle">@style/ListView.Dark</item>
+        <item name="android:progressBarStyleHorizontal">@style/ProgressBar.Horizontal.Dark</item>
+        <item name="android:progressBarStyleSmallTitle">@style/ProgressBar.Title.Dark</item>
+    </style>
+    <style name="Theme.Inherit.Light" parent="@android:style/Theme.Light">
+        <item name="android:windowTitleSize">@dimen/button_height</item>
+        <item name="android:windowTitleBackgroundStyle">@style/ActionBar.Light</item>
+        <item name="android:scrollbarThumbHorizontal">@drawable/scrollbar_handle</item>
+        <item name="android:scrollbarThumbVertical">@drawable/scrollbar_handle</item>
+        <item name="android:listViewStyle">@style/ListView.Light</item>
+        <item name="android:progressBarStyleHorizontal">@style/ProgressBar.Horizontal.Light</item>
+        <item name="android:progressBarStyleSmallTitle">@style/ProgressBar.Title.Light</item>
+    </style>
+    <style name="Theme.Inherit.Color" parent="@style/Theme.Inherit.Light">
+        <item name="android:progressBarStyleSmallTitle">@style/ProgressBar.Title.Dark</item>
+    </style>
+    <style name="Theme.Base.Translucid" parent="@style/Theme.Inherit.Dark">
+        <item name="android:textColorPrimary">@color/text_theme_dark</item>
+        <item name="android:textColorSecondary">@color/text_theme_dark_secondary</item>
+        <item name="android:windowBackground">?colorBackground</item>
+        <item name="android:dropDownListViewStyle">@style/ListView.DropDown</item>
+        <item name="colorActionIcon">@color/icon_dark</item>
+        <item name="colorDialog">@color/dialog_dark</item>
+        <item name="colorMenuIcon">?themeIconColor</item>
+        <item name="colorNavigateBar">?colorActionBar</item>
+        <item name="colorStatusBar">?colorActionBar</item>
+        <item name="bgInterface">@color/icon_tlc_background</item>
+        <item name="bgAlbum">@color/icon_tlc_background</item>
+        <item name="bgView">@color/icon_tlc_background</item>
+        <item name="bgSecurity">@color/icon_tlc_background</item>
+        <item name="bgSlideshow">@color/icon_tlc_background</item>
+        <item name="bgUpdate">@color/icon_tlc_background</item>
+        <item name="bgCache">@color/icon_tlc_background</item>
+        <item name="bgAbout">@color/icon_tlc_background</item>
+        <item name="icoPass">@color/icon_pass_dark</item>
+        <item name="icoInterface">?android:colorAccent</item>
+        <item name="icoAlbum">?android:colorAccent</item>
+        <item name="icoView">?android:colorAccent</item>
+        <item name="icoSecurity">?android:colorAccent</item>
+        <item name="icoSlideshow">?android:colorAccent</item>
+        <item name="icoUpdate">?android:colorAccent</item>
+        <item name="icoCache">?android:colorAccent</item>
+        <item name="icoAbout">?android:colorAccent</item>
+        <item name="colorWarning">?android:textColorSecondary</item>
+        <item name="menuIconColor">?android:textColorSecondary</item>
+        <item name="themeIconColor">?android:colorAccent</item>
+        <item name="pathBarColor">?colorActionBar</item>
+        <item name="colorDivider">@color/divider_dark</item>
+    </style>
+    <style name="Theme.Base.Light" parent="@style/Theme.Inherit.Light">
+        <item name="android:textColorPrimary">@color/text_theme_light</item>
+        <item name="android:textColorSecondary">@color/text_theme_light_secondary</item>
+        <item name="android:windowBackground">?colorBackground</item>
+        <item name="android:dropDownListViewStyle">@style/ListView.DropDown</item>
+        <item name="colorActionIcon">@color/icon_light</item>
+        <item name="colorDialog">@color/dialog_light</item>
+        <item name="colorMenuIcon">?themeIconColor</item>
+        <item name="colorNavigateBar">?colorActionBar</item>
+        <item name="colorStatusBar">?colorActionBar</item>
+        <item name="bgInterface">#ff2196f3</item>
+        <item name="bgAlbum">#ff4caf50</item>
+        <item name="bgView">#ffff5722</item>
+        <item name="bgSecurity">#ff009688</item>
+        <item name="bgSlideshow">#ffff9800</item>
+        <item name="bgUpdate">#ff673ab7</item>
+        <item name="bgCache">#ffe91e63</item>
+        <item name="bgAbout">#ff607d8b</item>
+        <item name="icoPass">@color/icon_pass_light</item>
+        <item name="icoInterface">?colorBackground</item>
+        <item name="icoAlbum">?colorBackground</item>
+        <item name="icoView">?colorBackground</item>
+        <item name="icoSecurity">?colorBackground</item>
+        <item name="icoSlideshow">?colorBackground</item>
+        <item name="icoUpdate">?colorBackground</item>
+        <item name="icoCache">?colorBackground</item>
+        <item name="icoAbout">?colorBackground</item>
+        <item name="colorWarning">@color/icon_warning_light</item>
+        <item name="menuIconColor">?android:textColorSecondary</item>
+        <item name="themeIconColor">?android:colorAccent</item>
+        <item name="pathBarColor">?colorActionBar</item>
+        <item name="colorDivider">@color/divider_light</item>
+    </style>
+    <style name="Theme.Base.Color" parent="@style/Theme.Inherit.Color">
+        <item name="android:textColorPrimary">@color/text_theme_light</item>
+        <item name="android:textColorSecondary">@color/text_theme_light_secondary</item>
+        <item name="android:windowBackground">?colorBackground</item>
+        <item name="android:dropDownListViewStyle">@style/ListView.DropDown</item>
+        <item name="colorActionIcon">@android:color/white</item>
+        <item name="colorDialog">@color/dialog_light</item>
+        <item name="colorMenuIcon">?themeIconColor</item>
+        <item name="colorNavigateBar">@android:color/black</item>
+        <item name="colorStatusBar">?colorActionBar</item>
+        <item name="bgInterface">#ff2196f3</item>
+        <item name="bgAlbum">#ff4caf50</item>
+        <item name="bgView">#ffff5722</item>
+        <item name="bgSecurity">#ff009688</item>
+        <item name="bgSlideshow">#ffff9800</item>
+        <item name="bgUpdate">#ff673ab7</item>
+        <item name="bgCache">#ffe91e63</item>
+        <item name="bgAbout">#ff607d8b</item>
+        <item name="icoPass">@color/icon_pass_light</item>
+        <item name="icoInterface">?colorBackground</item>
+        <item name="icoAlbum">?colorBackground</item>
+        <item name="icoView">?colorBackground</item>
+        <item name="icoSecurity">?colorBackground</item>
+        <item name="icoSlideshow">?colorBackground</item>
+        <item name="icoUpdate">?colorBackground</item>
+        <item name="icoCache">?colorBackground</item>
+        <item name="icoAbout">?colorBackground</item>
+        <item name="colorWarning">@color/icon_warning_light</item>
+        <item name="menuIconColor">?android:textColorSecondary</item>
+        <item name="themeIconColor">?android:colorAccent</item>
+        <item name="pathBarColor">?colorBackground</item>
+        <item name="colorDivider">@color/divider_light</item>
+    </style>
+    <style name="Theme.Translucid" parent="@style/Theme.Base.Translucid">
+        <item name="colorActionBar">@color/bar_translucid</item>
+        <item name="colorBackground">@color/theme_material_translucid</item>
+        <item name="colorMask">@color/theme_material_translucid</item>
+    </style>
+    <style name="Theme.Dark" parent="@style/Theme.Base.Dark">
+        <item name="colorActionBar">@color/bar_material_dark</item>
+        <item name="colorBackground">@color/theme_material_dark</item>
+    </style>
+    <style name="Theme.Black" parent="@style/Theme.Base.Dark">
+        <item name="colorActionBar">@color/bar_material_black</item>
+        <item name="colorBackground">@color/theme_material_black</item>
+        <item name="colorMask">@color/dialog_black</item>
+    </style>
+    <style name="Theme.Blue" parent="@style/Theme.Base.Color">
+        <item name="colorActionBar">@color/theme_material_blue</item>
+        <item name="colorBackground">@color/theme_material_light</item>
+        <item name="colorMask">@color/dialog_light</item>
+        <item name="colorNavigateBar">@color/theme_material_blue</item>
+        <item name="colorStatusBar">@color/bar_material_blue</item>
+    </style>
+    <style name="Theme.DarkColor" parent="@style/Theme.Base.Dark">
+        <item name="colorActionBar">@color/theme_material_dark_color</item>
+        <item name="colorBackground">@color/theme_material_dark_color</item>
+        <item name="colorMask">@color/dialog_dark_color</item>
+        <item name="themeIconColor">?android:textColorPrimary</item>
+    </style>
+    <style name="Theme.LightColor" parent="@style/Theme.Base.Color">
+        <item name="colorActionBar">@color/accent_theme_light</item>
+        <item name="colorBackground">@color/theme_material_light</item>
+        <item name="colorMask">@color/dialog_light</item>
+        <item name="themeIconColor">?android:textColorPrimary</item>
+    </style>
+    <style name="Theme.Player" parent="@style/Theme.Dark">
+        <item name="android:seekBarStyle">@style/SeekBar.Video</item>
+        <item name="colorActionBar">@color/bar_translucid</item>
+        <item name="colorBackground">@android:color/black</item>
+    </style>
+    <style name="Animation.Activity" parent="@android:style/Animation" />
+    <style name="Theme.Inherit.Material.Dark" parent="@android:style/Theme">
+        <item name="android:windowTitleSize">@dimen/button_height</item>
+        <item name="android:windowTitleBackgroundStyle">@style/ActionBar.Dark</item>
+        <item name="android:scrollbarThumbHorizontal">@drawable/scrollbar_handle</item>
+        <item name="android:scrollbarThumbVertical">@drawable/scrollbar_handle</item>
+        <item name="android:listViewStyle">@style/ListView.Dark</item>
+        <item name="android:progressBarStyleHorizontal">@style/ProgressBar.Horizontal.Dark</item>
+        <item name="android:progressBarStyleSmallTitle">@style/ProgressBar.Title.Dark</item>
+    </style>
+    <style name="Theme.Base.Dark" parent="@style/Theme.Inherit.Material.Dark">
+        <item name="android:textColorPrimary">@color/text_theme_dark</item>
+        <item name="android:textColorSecondary">@color/text_theme_dark_secondary</item>
+        <item name="android:windowBackground">?colorBackground</item>
+        <item name="android:dropDownListViewStyle">@style/ListView.DropDown</item>
+        <item name="colorActionIcon">@color/icon_dark</item>
+        <item name="colorDialog">@color/dialog_dark</item>
+        <item name="colorMenuIcon">?themeIconColor</item>
+        <item name="colorNavigateBar">?colorActionBar</item>
+        <item name="colorStatusBar">?colorActionBar</item>
+        <item name="bgInterface">#ff64b5f6</item>
+        <item name="bgAlbum">#ff81c784</item>
+        <item name="bgView">#ffff8a65</item>
+        <item name="bgSecurity">#ff4db6ac</item>
+        <item name="bgSlideshow">#ffffcc80</item>
+        <item name="bgUpdate">#ffb39ddb</item>
+        <item name="bgCache">#fff48fb1</item>
+        <item name="bgAbout">#ffb0bec5</item>
+        <item name="icoPass">@color/icon_pass_dark</item>
+        <item name="icoInterface">?colorBackground</item>
+        <item name="icoAlbum">?colorBackground</item>
+        <item name="icoView">?colorBackground</item>
+        <item name="icoSecurity">?colorBackground</item>
+        <item name="icoSlideshow">?colorBackground</item>
+        <item name="icoUpdate">?colorBackground</item>
+        <item name="icoCache">?colorBackground</item>
+        <item name="icoAbout">?colorBackground</item>
+        <item name="colorWarning">@color/icon_warning_dark</item>
+        <item name="menuIconColor">?android:textColorSecondary</item>
+        <item name="themeIconColor">?android:colorAccent</item>
+        <item name="pathBarColor">?colorActionBar</item>
+        <item name="colorDivider">@color/divider_dark</item>
+    </style>
+    <style name="Theme.AppCompat.Light.NoActionBar" parent="@style/Theme.Inherit.Light">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowActionBar">false</item>
+    </style>
+    <style name="LaunchScreen" parent="@style/Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowBackground">@drawable/launch_screen</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="colorActionIcon">@color/icon_dark</item>
+        <item name="colorNavigateBar">@color/theme_material_black</item>
+    </style>
+    <style name="LaunchActivity" parent="@style/Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowBackground">@drawable/launch_screen_video</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="colorActionIcon">@android:color/transparent</item>
+        <item name="colorNavigateBar">@android:color/black</item>
+    </style>
+</resources>

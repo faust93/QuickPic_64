@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <Preference android:icon="@drawable/ic_update_check" android:title="@string/update_check_now" android:key="checkForUpdates" />
+    <PreferenceCategory android:layout="@layout/pref_divider" />
+    <PreferenceCategory android:layout="@layout/pref_category" android:title="@string/settings">
+        <ListPreference android:icon="@drawable/ic_update_channel" android:entries="@array/update_channel" android:title="@string/update_channel" android:key="channel" android:defaultValue="alternative" android:entryValues="@array/update_channel" />
+        <SwitchPreference android:icon="@drawable/ic_invisible" android:title="@string/update_auto" android:key="updates_on_startup" android:summary="@string/update_auto_desc" android:defaultValue="true" />
+        <Preference android:layout="@layout/pref_divider" />
+        <Preference android:icon="@drawable/ic_preference_warning" android:selectable="false" android:summary="@string/update_warning" />
+    </PreferenceCategory>
+</PreferenceScreen>

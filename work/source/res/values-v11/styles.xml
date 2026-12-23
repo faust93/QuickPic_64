@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="ActionItem">
+        <item name="android:background">?android:selectableItemBackground</item>
+        <item name="android:focusable">true</item>
+    </style>
+    <style name="ActionButton.Base" parent="@style/ActionButton.System">
+        <item name="android:focusable">true</item>
+        <item name="android:layout_height">?android:actionBarSize</item>
+    </style>
+    <style name="ActionText" parent="@style/ActionItem">
+        <item name="android:textSize">@dimen/action_text_size</item>
+        <item name="android:textColor">?android:textColorPrimary</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:padding">2.0dp</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">?android:actionBarSize</item>
+        <item name="android:minWidth">4.0dp</item>
+        <item name="android:singleLine">true</item>
+    </style>
+    <style name="ListView.DropDown" parent="@android:style/Widget.Holo.ListView.DropDown">
+        <item name="android:divider">@null</item>
+    </style>
+    <style name="SeekBar.System" parent="@android:style/Widget.Holo.SeekBar" />
+    <style name="Theme.Dialog.Dark" parent="@android:style/Theme.Holo.Dialog" />
+    <style name="Theme.Dialog.Light" parent="@android:style/Theme.Holo.Light.Dialog" />
+    <style name="Theme.Inherit.Dark" parent="@style/Theme.System.Dark">
+        <item name="android:actionBarStyle">@style/ActionBar.Dark</item>
+        <item name="android:actionModeBackground">@null</item>
+    </style>
+    <style name="Theme.Inherit.Light" parent="@style/Theme.System.Light">
+        <item name="android:actionBarStyle">@style/ActionBar.Light</item>
+        <item name="android:actionModeBackground">@null</item>
+    </style>
+    <style name="Theme.Inherit.Color" parent="@style/Theme.System.Color">
+        <item name="android:actionBarStyle">@style/ActionBar.Color</item>
+        <item name="android:actionModeBackground">@null</item>
+    </style>
+    <style name="ActionBar.System.Dark" parent="@android:style/Widget.Holo.ActionBar" />
+    <style name="ActionBar.System.Light" parent="@android:style/Widget.Holo.Light.ActionBar" />
+    <style name="ActionBar.System.Color" parent="@android:style/Widget.Holo.Light.ActionBar">
+        <item name="android:titleTextStyle">@android:style/TextAppearance.Medium.Inverse</item>
+        <item name="android:subtitleTextStyle">@android:style/TextAppearance.Small.Inverse</item>
+    </style>
+    <style name="ActionBar.Inherit.Dark" parent="@style/ActionBar.System.Dark" />
+    <style name="ActionBar.Inherit.Light" parent="@style/ActionBar.System.Light" />
+    <style name="ActionBar.Inherit.Color" parent="@style/ActionBar.System.Color" />
+    <style name="ActionBar.TabText.Color" parent="@android:style/TextAppearance.Medium.Inverse" />
+    <style name="ActionButton.System" parent="@android:style/Widget.Holo.ActionButton" />
+    <style name="Theme.System.Dark" parent="@android:style/Theme.Holo">
+        <item name="android:actionButtonStyle">@style/ActionButton</item>
+        <item name="android:actionBarSize">@dimen/action_bar_size</item>
+    </style>
+    <style name="Theme.System.Light" parent="@android:style/Theme.Holo.Light">
+        <item name="android:actionButtonStyle">@style/ActionButton</item>
+        <item name="android:actionBarSize">@dimen/action_bar_size</item>
+    </style>
+    <style name="Theme.System.Color" parent="@style/Theme.System.Light">
+        <item name="android:actionBarTabTextStyle">@style/ActionBar.TabText.Color</item>
+    </style>
+    <style name="Theme.Inherit.Material.Dark" parent="@style/Theme.System.Gray">
+        <item name="android:actionBarStyle">@style/ActionBar.Dark</item>
+        <item name="android:actionModeBackground">@null</item>
+    </style>
+</resources>

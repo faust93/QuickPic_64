@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:paddingLeft="4.0dp" android:paddingRight="4.0dp" android:descendantFocusability="blocksDescendants" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="64.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/icon" android:padding="2.0dp" android:layout_width="64.0dp" android:layout_height="64.0dp" android:scaleType="fitCenter" />
+    <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:padding="2.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <TextView android:textAppearance="?android:textAppearanceMedium" android:id="@id/title" android:paddingLeft="4.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:singleLine="true" />
+        <ProgressBar android:id="@id/progress" android:paddingRight="4.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" style="?android:attr/progressBarStyleHorizontal" />
+    </LinearLayout>
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/action" style="@style/ActionButton" />
+</LinearLayout>

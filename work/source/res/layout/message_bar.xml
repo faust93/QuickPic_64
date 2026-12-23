@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="top" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:background="#ffffff80" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="16.0dp" android:textColor="@android:color/black" android:autoLink="all" android:id="@id/message" android:paddingLeft="8.0dp" android:paddingTop="8.0dp" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/message_close" style="@style/ActionButton" />
+    </LinearLayout>
+</FrameLayout>

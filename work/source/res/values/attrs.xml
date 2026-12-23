@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="colorActionBar" format="color|reference" />
+    <attr name="colorActionIcon" format="color|reference" />
+    <attr name="colorBackground" format="color|reference" />
+    <attr name="colorDialog" format="color|reference" />
+    <attr name="colorMask" format="color|reference" />
+    <attr name="colorMenuIcon" format="color|reference" />
+    <attr name="colorNavigateBar" format="color|reference" />
+    <attr name="colorStatusBar" format="color|reference" />
+    <attr name="bgInterface" format="color|reference" />
+    <attr name="bgAlbum" format="color|reference" />
+    <attr name="bgView" format="color|reference" />
+    <attr name="bgSecurity" format="color|reference" />
+    <attr name="bgSlideshow" format="color|reference" />
+    <attr name="bgUpdate" format="color|reference" />
+    <attr name="bgCache" format="color|reference" />
+    <attr name="bgAbout" format="color|reference" />
+    <attr name="icoPass" format="color|reference" />
+    <attr name="icoInterface" format="color|reference" />
+    <attr name="icoAlbum" format="color|reference" />
+    <attr name="icoView" format="color|reference" />
+    <attr name="icoSecurity" format="color|reference" />
+    <attr name="icoSlideshow" format="color|reference" />
+    <attr name="icoUpdate" format="color|reference" />
+    <attr name="icoCache" format="color|reference" />
+    <attr name="icoAbout" format="color|reference" />
+    <attr name="colorWarning" format="color|reference" />
+    <attr name="menuIconColor" format="color|reference" />
+    <attr name="themeIconColor" format="color|reference" />
+    <attr name="pathBarColor" format="color|reference" />
+    <attr name="colorDivider" format="color|reference" />
+</resources>
